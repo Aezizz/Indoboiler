@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0f2a4a;
+  --color-brand-orange: #f97316;
+  --color-navy-900: #0f2a4a;
+  --color-surface-slate: #f8fafc;
+  --color-slate-muted: #64748b;
+}

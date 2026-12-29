@@ -1,0 +1,48 @@
+import type { ProjectItem } from '../types/company';
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'prj-og-01',
+    title: 'Pressure Vessel & Heat Exchanger Overhaul',
+    client: 'Upstream Oil & Gas Operator',
+    sector: 'Oil & Gas',
+    location: 'Balikpapan, Kalimantan Timur',
+    year: 2025,
+    category: 'Overhaul & NDT',
+    summary: 'Inspeksi menyeluruh, retubing heat exchanger, dan sertifikasi ulang PUBT.',
+    imagePath: '/images/projects/oil-gas-overhaul.jpg',
+  },
+  {
+    id: 'prj-fmcg-01',
+    title: '15 TPH Water-Tube Boiler Retubing',
+    client: 'National Food & Beverage Group',
+    sector: 'FMCG',
+    location: 'Cikarang, Jawa Barat',
+    year: 2025,
+    category: 'Retubing',
+    summary: 'Penggantian tube bank dan tuning pembakaran untuk efisiensi bahan bakar.',
+    imagePath: '/images/projects/fmcg-retubing.jpg',
+  },
+  {
+    id: 'prj-mar-01',
+    title: 'Auxiliary Marine Boiler Reconditioning',
+    client: 'Maritime Fleet Operator',
+    sector: 'Marine',
+    location: 'Surabaya, Jawa Timur',
+    year: 2024,
+    category: 'Marine Service',
+    summary: 'Perbaikan refractory, hydrotest, dan kalibrasi safety valve kapal niaga.',
+    imagePath: '/images/projects/marine-boiler.jpg',
+  },
+  {
+    id: 'prj-pwr-01',
+    title: 'Remaining Life Assessment (RLA) Boiler',
+    client: 'Industrial Captive Power Plant',
+    sector: 'Power Plant',
+    location: 'Cilegon, Banten',
+    year: 2025,
+    category: 'RLA & Engineering',
+    summary: 'Evaluasi umur sisa header dan superheater untuk perpanjangan izin operasi.',
+    imagePath: '/images/projects/power-plant-rla.jpg',
+  },
+];
