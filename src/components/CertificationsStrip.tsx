@@ -31,24 +31,22 @@ export function CertificationsStrip({
             key={cert.id}
             className="rounded-lg bg-white border border-slate-border p-3.5 flex items-start gap-3"
           >
-            {cert.imageSlot && (
-              <div className="w-14 h-11 rounded overflow-hidden shrink-0 border border-slate-border">
-                <SafeImage
-                  src={cert.imageSlot}
-                  alt={cert.name}
-                  className="w-full h-full object-cover"
-                  placeholderLabel="CERT"
-                />
-              </div>
-            )}
+            <div className="w-14 h-11 rounded overflow-hidden shrink-0 border border-slate-border bg-[var(--navy-900)]">
+              <SafeImage
+                src={cert.imageSlot}
+                alt={cert.name}
+                className="w-full h-full object-cover"
+                placeholderLabel="CERT"
+              />
+            </div>
 
             <div className="min-w-0 flex-1">
-              <div className="flex items-center justify-between gap-2">
-                <p className="text-sm font-bold text-navy-900 truncate">
+              <div className="flex items-start justify-between gap-2">
+                <p className="text-sm font-bold text-navy-900 leading-snug break-words">
                   {cert.name}
                 </p>
                 {cert.needsVerification && (
-                  <span className="shrink-0 rounded bg-slate-surface-alt border border-slate-border px-1.5 py-0.5 text-[10px] font-semibold text-slate-muted">
+                  <span className="shrink-0 rounded bg-[#FFFBEB] border border-[var(--warning)]/45 px-1.5 py-0.5 text-[8.5px] font-bold text-[#92400E] whitespace-nowrap mt-0.5">
                     [VERIFY 2026]
                   </span>
                 )}

@@ -25,7 +25,7 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
     address: 'Jl. Puri Gading Raya Blok I-3 No. 5, Jati Melati, Bekasi, Jawa Barat',
     phone: '+62 21 8430 8899',
     fax: '+62 21 8430 8877',
-    email: 'sales@indoboiler.com',
+    email: 'sales@indoboiler.co.id',
     imageSlot: '/images/facility/head-office-workshop.jpg',
   },
   {
@@ -34,7 +34,7 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
     address:
       'Greenland International Warehouse Park, Cluster Batavia Blok AG No. 9, Delta Mas, Cikarang Pusat, Bekasi, Jawa Barat',
     phone: '+62 21 8430 8899',
-    email: 'sales@indoboiler.com',
+    email: 'sales@indoboiler.co.id',
     imageSlot: '/images/facility/head-office-workshop.jpg',
   },
 ];

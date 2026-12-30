@@ -37,7 +37,6 @@ export function SafeImage({
       alt={alt}
       className={className}
       onError={() => setHasError(true)}
-      loading="lazy"
     />
   );
 }

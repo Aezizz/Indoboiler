@@ -74,7 +74,7 @@ export function ServicesAccordion({
                 {isOpen && (
                   <div className="px-3.5 pb-3.5 pt-2 border-t border-slate-border/70 space-y-3">
                     {scope.imageSlot && (
-                      <div className="h-28 rounded overflow-hidden border border-slate-border">
+                      <div className="h-28 rounded overflow-hidden border border-slate-border bg-[var(--navy-900)]">
                         <SafeImage
                           src={scope.imageSlot}
                           alt={scope.title}

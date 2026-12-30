@@ -196,24 +196,30 @@ export function MobileLayout({ children }: MobileLayoutProps) {
       default:
         return (
           <>
+            <div className="pt-4 flex justify-center">
+              <span className="inline-flex items-center rounded-full bg-[var(--orange-50)] border border-[var(--orange)]/25 px-3.5 py-1 text-[11px] font-bold text-[var(--orange-600)] tracking-wide">
+                About Us
+              </span>
+            </div>
+
             <StatsGrid metrics={HOME_CONTENT.kpis} />
 
-            <section className="py-4 border-t border-slate-border">
-              <div className="rounded-lg bg-navy-900 text-white p-4 space-y-2">
+            <section className="py-4 border-t border-[var(--border)]">
+              <div className="rounded-lg bg-[var(--navy)] border border-[var(--navy-700)] text-white p-4 space-y-2">
                 <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-1.5 text-safety-500">
-                    <Flame className="w-4 h-4" aria-hidden="true" />
-                    <span className="text-xs font-bold uppercase tracking-wider">
+                  <div className="flex items-center gap-1.5 text-[var(--orange)] min-w-0">
+                    <Flame className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span className="text-xs font-bold uppercase tracking-wider truncate">
                       {HOME_CONTENT.biomassHighlight.title}
                     </span>
                   </div>
                   {HOME_CONTENT.biomassHighlight.needsVerification && (
-                    <span className="rounded bg-navy-950 border border-navy-800 px-1.5 py-0.5 text-[9px] font-semibold text-slate-300">
+                    <span className="shrink-0 rounded bg-[var(--warning)]/15 border border-[var(--warning)]/45 px-1.5 py-0.5 text-[8.5px] font-bold text-[#FCD34D] whitespace-nowrap">
                       [VERIFY 2026]
                     </span>
                   )}
                 </div>
-                <p className="text-xs leading-relaxed text-slate-200">
+                <p className="text-xs leading-relaxed text-[#CBD5E1]">
                   {HOME_CONTENT.biomassHighlight.description}
                 </p>
               </div>
@@ -300,7 +306,7 @@ export function MobileLayout({ children }: MobileLayoutProps) {
         {children}
       </main>
 
-      <Footer />
+      <Footer onNavigate={navigate} />
 
       <SideDrawer
         isOpen={isDrawerOpen}

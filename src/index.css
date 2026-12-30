@@ -1,9 +1,58 @@
 @import "tailwindcss";
 
+:root {
+  --navy: #0F2A4A;
+  --navy-700: #0B2039;
+  --navy-900: #081A30;
+  --orange: #F97316;
+  --orange-600: #EA580C;
+  --orange-50: #FFF7ED;
+  --bg: #FFFFFF;
+  --surface: #F1F5F9;
+  --surface-2: #F8FAFC;
+  --border: #E2E8F0;
+  --text: #0F2A4A;
+  --text-2: #475569;
+  --text-3: #94A3B8;
+  --success: #16A34A;
+  --warning: #F59E0B;
+}
+
 @theme {
-  --color-brand-navy: #0f2a4a;
-  --color-brand-orange: #f97316;
-  --color-navy-900: #0f2a4a;
-  --color-surface-slate: #f8fafc;
-  --color-slate-muted: #64748b;
+  --color-navy: #0F2A4A;
+  --color-navy-700: #0B2039;
+  --color-navy-800: #0B2039;
+  --color-navy-900: #081A30;
+  --color-navy-950: #081A30;
+  --color-orange: #F97316;
+  --color-orange-600: #EA580C;
+  --color-orange-50: #FFF7ED;
+  --color-safety-500: #F97316;
+  --color-safety-600: #EA580C;
+  --color-brand-navy: #0F2A4A;
+  --color-brand-orange: #F97316;
+  --color-slate-surface: #F1F5F9;
+  --color-slate-surface-alt: #F8FAFC;
+  --color-slate-border: #E2E8F0;
+  --color-slate-muted: #475569;
+  --color-success: #16A34A;
+  --color-warning: #F59E0B;
+}
+
+html,
+body {
+  background-color: var(--surface);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }

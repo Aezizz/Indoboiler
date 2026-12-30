@@ -53,7 +53,7 @@ export function ClientsSection({
         </span>
       </div>
 
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
         {SECTOR_FILTERS.map((filter) => {
           const active = selectedSector === filter.id && !showCollage;
           return (
@@ -102,7 +102,7 @@ export function ClientsSection({
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-3 md:grid-cols-6 gap-2">
+        <div className="grid grid-cols-3 gap-2">
           {filteredClients.map((client) => (
             <button
               key={client.id}

@@ -34,7 +34,7 @@ export function ProjectsCarousel({ projects }: ProjectsCarouselProps) {
       <div
         role="tablist"
         aria-label="Filter projects by sector"
-        className="flex items-center gap-1.5 overflow-x-auto pb-2 mb-3"
+        className="flex items-center gap-1.5 overflow-x-auto pb-2 mb-3 no-scrollbar"
       >
         {SECTORS.map((sector) => {
           const active = selectedSector === sector;
@@ -64,7 +64,7 @@ export function ProjectsCarousel({ projects }: ProjectsCarouselProps) {
           </p>
         </div>
       ) : (
-        <div className="flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory">
+        <div className="flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory no-scrollbar">
           {filteredProjects.map((project) => (
             <article
               key={project.id}

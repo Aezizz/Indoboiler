@@ -26,7 +26,7 @@ export function TentangSubNav({ currentPath, onNavigate }: TentangSubNavProps) {
 
       <nav
         aria-label="Sub-navigasi Tentang Kami"
-        className="flex items-center gap-1.5 overflow-x-auto pb-1"
+        className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar"
       >
         {TENTANG_TABS.map((tab) => {
           const isActive = currentPath === tab.path;
