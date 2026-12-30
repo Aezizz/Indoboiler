@@ -1,14 +1,14 @@
-import { useRef, useState } from 'react';
+import { useRef, useState } from "react";
 import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
   ShieldCheck,
   Wrench,
-} from 'lucide-react';
-import { HOME_CONTENT } from '../data/homeContent';
-import { SafeImage } from './SafeImage';
-import type { ImageSlide } from './ImageSlider';
+} from "lucide-react";
+import { HOME_CONTENT } from "../data/homeContent";
+import { SafeImage } from "./SafeImage";
+import type { ImageSlide } from "./ImageSlider";
 
 export interface HeroProps {
   onRfqClick?: () => void;
@@ -17,18 +17,18 @@ export interface HeroProps {
 
 const HERO_SLIDES: ImageSlide[] = [
   {
-    src: '/images/dummy/hero-boiler-facility.svg',
-    alt: 'PT. Indoboiler industrial horizontal fire-tube boiler facility',
-    caption: 'Boiler & Pressure Vessel Facility',
-    badge: 'DUMMY',
-    placeholderLabel: 'Boiler & Pressure Vessel Facility',
+    src: "/images/dummy/indoboiler.jpg",
+    alt: "PT. Indoboiler industrial horizontal fire-tube boiler facility",
+    caption: "Boiler & Pressure Vessel Facility",
+    badge: "DUMMY",
+    placeholderLabel: "Boiler & Pressure Vessel Facility",
   },
   {
-    src: '/images/dummy/hero-steam-piping.svg',
-    alt: 'PT. Indoboiler water treatment and steam piping system',
-    caption: 'Water Treatment & Steam Piping',
-    badge: 'DUMMY',
-    placeholderLabel: 'Water Treatment & Steam Piping',
+    src: "/images/dummy/indoboiler.jpg",
+    alt: "PT. Indoboiler water treatment and steam piping system",
+    caption: "Water Treatment & Steam Piping",
+    badge: "DUMMY",
+    placeholderLabel: "Water Treatment & Steam Piping",
   },
 ];
 
@@ -44,7 +44,7 @@ export function Hero({ onRfqClick, onServicesClick }: HeroProps) {
     if (!el) return;
     el.scrollTo({
       left: next * el.clientWidth,
-      behavior: 'smooth',
+      behavior: "smooth",
     });
   };
 
@@ -76,7 +76,7 @@ export function Hero({ onRfqClick, onServicesClick }: HeroProps) {
           >
             {HERO_SLIDES.map((slide, idx) => (
               <div
-                key={`${slide.src ?? 'slide'}-${idx}`}
+                key={`${slide.src ?? "slide"}-${idx}`}
                 className="w-full h-full shrink-0 snap-center bg-[var(--navy-900)]"
               >
                 <SafeImage
@@ -157,11 +157,11 @@ export function Hero({ onRfqClick, onServicesClick }: HeroProps) {
                       type="button"
                       onClick={() => goTo(idx)}
                       aria-label={`Lihat slide ${idx + 1} dari ${count}`}
-                      aria-current={idx === activeIndex ? 'true' : undefined}
+                      aria-current={idx === activeIndex ? "true" : undefined}
                       className={`h-1.5 rounded-full transition-all ${
                         idx === activeIndex
-                          ? 'w-10 bg-white'
-                          : 'w-2 bg-white/45 hover:bg-white/75'
+                          ? "w-10 bg-white"
+                          : "w-2 bg-white/45 hover:bg-white/75"
                       }`}
                     />
                   ))}
